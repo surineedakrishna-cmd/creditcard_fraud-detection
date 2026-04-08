@@ -1,0 +1,13 @@
+prefix=D:/CODE PRACTICE/MACHINE_LEARNING/ml/Library
+exec_prefix=D:/CODE PRACTICE/MACHINE_LEARNING/ml/Library
+libdir=D:/CODE PRACTICE/MACHINE_LEARNING/ml/Library/lib
+sharedlibdir=D:/CODE PRACTICE/MACHINE_LEARNING/ml/Library/lib
+includedir=D:/CODE PRACTICE/MACHINE_LEARNING/ml/Library/include
+
+Name: zlib
+Description: zlib compression library
+Version: 1.3.1
+
+Requires:
+Libs: -L${libdir} -L${sharedlibdir} -lz
+Cflags: -I${includedir}
